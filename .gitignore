@@ -1,0 +1,45 @@
+# ---- Data: never commit ----
+# MIMIC-IV-ECG download (open access, but large; link to PhysioNet instead)
+files/
+*.zip
+*.dat
+*.hea
+machine_measurements.csv
+waveform_note_links.csv
+record_list.csv
+
+# Anything derived from the data, including the credentialed MIMIC-IV tables.
+# Per-record tables must stay off GitHub.
+*.csv
+*.parquet
+*.npy
+*.npz
+*.pkl
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# ---- Credentials ----
+.env
+*.env
+*credentials*.json
+*service_account*.json
+application_default_credentials.json
+
+# ---- Large or personal project files ----
+*.mp4
+ProjectReport.pdf
+
+# ---- Python and tooling ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
